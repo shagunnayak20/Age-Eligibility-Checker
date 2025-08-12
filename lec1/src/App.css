@@ -1,0 +1,79 @@
+/* App.css */
+
+body {
+  margin: 0;
+  background-color: grey;
+  display: flex;
+  justify-content: center; 
+  align-items: center;  
+  height: 100vh;    
+}
+
+
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center; 
+  height: 100%; 
+  text-align: center;
+}
+
+
+
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+label {
+  font-weight: bold;
+}
+
+input[type="date"] {
+  padding: 6px;
+  width: 100%;
+  margin-top: 5px;
+}
+
+button {
+  padding: 6px 12px;
+  margin-top: 10px;
+  background-color: blue;
+  color: black;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: blue;
+}
+
+.reason-link {
+  color: blue;
+  text-decoration: underline;
+  cursor: pointer;
+  margin-top: 15px;
+  display: inline-block;
+}
+
+.reason-text {
+  font-style: italic;
+  margin-top: 5px;
+}
+
+.result {
+  text-align: center;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.result.eligible {
+  color: green;
+}
+
+.result.not-eligible {
+  color: red;
+}
